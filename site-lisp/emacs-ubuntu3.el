@@ -950,6 +950,8 @@ This command does not push erased text to kill-ring."
 (find-file-other-window "/home/burak/Documents/Dropbox/bkps/1README.md")
 (find-file-other-window "/home/burak/Downloads")
 (find-file-other-window "/home/burak/Documents/classnotes")
+(find-file-other-window "/home/burak/Documents/classnotes/phy/phy_030_flgas4")
+(find-file-other-window "/home/burak/Downloads/gasintro")
 
 (switch-to-buffer "*scratch*")
 (delete-other-windows)
